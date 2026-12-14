@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 {% block title %}Meine Bücher – {{ SITE_NAME }}{% endblock %}
 {% block content %}
-<h1 class="page-title">Meine Bücher</h1>
+<h1 class="page-title" style="text-align:center; margin:50px">Meine Bücher</h1>
 
 <form class="addbook" method="post" action="{{ url_for('add_book') }}" enctype="multipart/form-data">
   <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
