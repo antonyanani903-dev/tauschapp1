@@ -1,6 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Cormorant:wght@300;400;500;600;700&display=swap');
 
-:root{
+:oot{
   /* Farben aus dem IBK-Logo: Himbeerrot #af385b, Schwarz. Das frühere Grün ist jetzt Pastellblau #7393B3. */
   --brand-green:#7393B3; --brand-rose:#af385b;
   --color-primary:#7393B3; --color-secondary:#7393B3; --color-accent:#af385b; --color-accent-hover:#8f2d49;
