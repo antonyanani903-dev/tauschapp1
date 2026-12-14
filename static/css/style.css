@@ -4,7 +4,7 @@
   /* Farben aus dem IBK-Logo: Himbeerrot #af385b, Schwarz. Das frühere Grün ist jetzt Pastellblau #7393B3. */
   --rand-green:#7393B3; --rand-rose:#af385b;
    --color-primary:#666666; --color-secondary:#444444; --color-accent:#555555; --color-accent-hover:#8f2d49;
-  --btn-blue:#7393B3; --btn-blue-hover:#0c4d77; --accent-ink:#af385b; --tint-green:rgba(115,147,179,.12); --int-rose:rgba(175,56,91,.09);
+  --btn-blue:#666666; --btn-blue-hover:#3a3a3a; --accent-ink:#444444; --tint-green:rgba(0,0,0,.05); --tint-rose:rgba(0,0,0,.05);
   --font-heading:'Cormorant', serif; --font-body:'Segoe UI', sans-serif;
   --surface:#f8f8f8; --card-border:#e0e0e0; --muted:#6b6b6b; --white:#ffffff; --ink:#333333;
   --danger:#c0392b; --error-bg:#fdecea; --success-bg:#f1f1ee;
