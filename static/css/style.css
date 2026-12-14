@@ -465,8 +465,5 @@ form.addbook button,
 .chat-input button{
   font-weight:400;
 }
-/* Startseite: Dunkelblauer Titel, IBK-Hinweis weiter unten, naeher am Footer */
+/* Startseite: dunkelblauer Titel */
 .landing h1, .landing h1 span{color:#0c4d77;}
-main.full:has(.landing){align-items:stretch; min-height:calc(100vh - 90px);}
-.landing{display:flex; flex-direction:column; align-items:flex-start; width:100%;}
-.landing .parent{display:flex; align-items:center; gap:14px; margin-top:auto; padding-top:90px;}
