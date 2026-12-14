@@ -4,7 +4,6 @@
 
 <details class="filter-bar" {% if not current_user.has_location %}open{% endif %}>
   <summary>
-    <span>📍</span>
     {% if current_user.has_location %}
       <span><strong>{{ current_user.location_label }}</strong> · {% if current_user.radius_km %}{{ current_user.radius_km }} km{% else %}überall{% endif %}</span>
     {% else %}
@@ -40,7 +39,7 @@
 </details>
 
 {% if my_active == 0 %}
-<div class="notice">💡 Du hast noch kein Buch eingestellt. Ein Match entsteht nur, wenn dir jemand etwas zurückgeben kann – <a href="{{ url_for('my_books') }}">lade jetzt ein Buch hoch</a>.</div>
+<div class="notice"> Du hast noch kein Buch eingestellt. Ein Match entsteht nur, wenn dir jemand etwas zurückgeben kann – <a href="{{ url_for('my_books') }}">lade jetzt ein Buch hoch</a>.</div>
 {% endif %}
 
 <div id="deck"
