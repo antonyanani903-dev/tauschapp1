@@ -1,8 +1,8 @@
 @import url('https://fonts.googleapis.com/css2?family=Cormorant:wght@300;400;500;600;700&display=swap');
 
-:oot{
+:root{
   /* Farben aus dem IBK-Logo: Himbeerrot #af385b, Schwarz. Das frühere Grün ist jetzt Pastellblau #7393B3. */
-  --brand-green:#7393B3; --brand-rose:#af385b;
+  --rand-green:#7393B3; --rand-rose:#af385b;
   --color-primary:#7393B3; --color-secondary:#7393B3; --color-accent:#af385b; --color-accent-hover:#8f2d49;
   --btn-blue:#7393B3; --btn-blue-hover:#0c4d77; --accent-ink:#af385b; --tint-green:rgba(115,147,179,.12); --tint-rose:rgba(175,56,91,.09);
   --font-heading:'Cormorant', serif; --font-body:'Segoe UI', sans-serif;
