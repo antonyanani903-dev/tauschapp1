@@ -7,10 +7,8 @@ services:
     startCommand: "gunicorn app:app --bind 0.0.0.0:$PORT --workers 1 --threads 4 --timeout 60"
     healthCheckPath: /healthz
     envVars:
-      - key: DATABASE_URL
-        fromDatabase:
-          name: seitentausch-db
-          property: connectionString
+      - key: DATABASE_URL        # Neon-Adresse (postgresql://...) im Render-Dashboard eintragen
+        sync: false
       - key: SECRET_KEY
         generateValue: true
       - key: PYTHON_VERSION
@@ -19,7 +17,7 @@ services:
       - key: APP_BASE_URL        # z. B. https://tausch.deine-domain.de (fuer Links in E-Mails)
         sync: false
       - key: SITE_NAME
-        value: Seitentausch
+        value: IBK Büchertausch
       - key: IMPRESSUM_URL
         sync: false
       - key: PRIVACY_URL
@@ -28,7 +26,11 @@ services:
         sync: false
       - key: GEO_CONTACT         # Kontakt-E-Mail fuer die Ortssuche (Nominatim-Nutzungsregeln)
         sync: false
-      - key: MAIL_SERVER         # IONOS: smtp.ionos.de
+      - key: SENDGRID_API_KEY    # alternativ zu Brevo (HTTPS)
+        sync: false
+      - key: BREVO_API_KEY       # Mailversand ueber HTTPS (siehe README) - funktioniert auf Render Free
+        sync: false
+      - key: MAIL_SERVER         # nur wenn SMTP erlaubt ist (nicht auf Render Free)
         sync: false
       - key: MAIL_PORT           # 587
         sync: false
@@ -38,9 +40,3 @@ services:
         sync: false
       - key: MAIL_FROM
         sync: false
-
-databases:
-  - name: seitentausch-db
-    plan: free
-    databaseName: seitentausch
-    user: seitentausch
