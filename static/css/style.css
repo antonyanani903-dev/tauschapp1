@@ -1,6 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Cormorant:wght@300;400;500;600;700&display=swap');
 
-:root{
+:oot{
   /* Farben aus dem IBK-Logo: Himbeerrot #af385b, Schwarz. Das frühere Grün ist jetzt Pastellblau #7393B3. */
   --rand-green:#7393B3; --rand-rose:#af385b;
   --color-primary:#7393B3; --color-secondary:#7393B3; --color-accent:#af385b; --color-accent-hover:#8f2d49;
@@ -11,6 +11,30 @@
   padding-top: env(safe-area-inset-top,0px);
   padding-bottom: env(safe-area-inset-bottom,0px);
 }
+
+
+:root{
+4
+  /* Farben aus dem IBK-Logo: Himbeerrot #af385b, Schwarz. Das frühere Grün ist jetzt Pastellblau #7393B3. */
+5
+  --rand-green:#2b2a33; --rand-rose:#af385b;
+6
+  --color-primary:#666666; --color-secondary:#444444; --color-accent:#555555; --color-accent-hover:#3a3a3a;
+7
+  --btn-blue:#666666; --btn-blue-hover:#3a3a3a; --accent-ink:#444444; --tint-green:rgba(0,0,0,.05); --tint-rose:rgba(0,0,0,.05);
+8
+  --font-heading:'Cormorant', serif; --font-body:'Segoe UI', sans-serif;
+9
+  --surface:#f8f8f8; --card-border:#e0e0e0; --muted:#777777; --white:#ffffff; --ink:#333333;
+10
+  --danger:#c0392b; --error-bg:#fdecea; --success-bg:#efefef;
+11
+  padding-top: env(safe-area-inset-top,0px);
+12
+  padding-bottom: env(safe-area-inset-bottom,0px);
+13
+}
+
 *{box-sizing:border-box; margin:0; padding:0;}
 html{height:100%;}
 body{
