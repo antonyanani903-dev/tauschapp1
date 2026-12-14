@@ -39,7 +39,7 @@
 </details>
 
 {% if my_active == 0 %}
-<div class="notice"> Du hast noch kein Buch eingestellt. Ein Match entsteht nur, wenn dir jemand etwas zurückgeben kann – <a href="{{ url_for('my_books') }}">lade jetzt ein Buch hoch</a>.</div>
+<div class="notice"> Du hast noch kein Buch eingestellt. Ein Treffer entsteht nur, wenn dir jemand etwas zurückgeben kann – <a href="{{ url_for('my_books') }}">lade jetzt ein Buch hoch</a>.</div>
 {% endif %}
 
 <div id="deck"
@@ -75,7 +75,7 @@
     </form>
     {% endif %}
   {% else %}
-    <p>Du hast alle aktuellen Bücher gesehen. Schau später wieder vorbei – wir melden uns, wenn es ein Match gibt.</p>
+    <p>Du hast alle aktuellen Bücher gesehen. Schau später wieder vorbei – wir melden uns, wenn es ein Treffer gibt.</p>
   {% endif %}
 </div>
 
