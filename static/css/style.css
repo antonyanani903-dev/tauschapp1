@@ -31,7 +31,7 @@ header{
   box-shadow:0 4px 6px -2px rgba(0,0,0,.08);
 }
 .brand{font-family:var(--font-heading); font-size:24px; font-weight:600; color:var(--color-secondary); display:inline-flex; align-items:center; gap:9px;}
-.brand-mark{height:56px; width:auto; display:block;}
+.brand-mark{height:76px; width:auto; display:block;}
 header{position:sticky;}
 .brand-text{color:var(--color-secondary);}
 .brand-text span{color:var(--accent-ink);}
