@@ -403,7 +403,7 @@ header{position:sticky;}
 .menu-backdrop{position:fixed; inset:0; z-index:110; background:rgba(0,0,0,.3);}
 
 /* Footer wie auf ibk-bilderbuch.de */
-.site-footer{background:#ebebe3; padding:22px 10px calc(22px + env(safe-area-inset-bottom,0px)); text-align:center; color:#333; font-family:var(--font-heading); font-size:1.1rem; margin-top:auto;}
+.site-footer{ackground:#ebebe3; padding:22px 10px calc(22px + env(safe-area-inset-bottom,0px)); text-align:center; color:#333; font-family:var(--font-heading); font-size:1.1rem; margin-top:auto;}
 .site-footer a{color:inherit;}
 .site-footer p{font-size:1.1rem; line-height:1.7; margin:0;}
 .site-footer p a:hover{text-decoration:underline;}
