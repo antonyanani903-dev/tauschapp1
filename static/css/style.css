@@ -407,7 +407,7 @@ header{position:sticky;}
 .site-footer a{color:inherit;}
 .site-footer p{font-size:1.1rem; line-height:1.7; margin:0;}
 .site-footer p a:hover{text-decoration:underline;}
-.site-footer .social-icons{color:#333; font-size:2em; margin:2px; line-height:1; display:flex; justify-content:center; gap:8px;}
+.site-footer .social-icons{color:#777; font-size:2em; margin:2px; line-height:1; display:flex; justify-content:center; gap:8px;}
 .site-footer .social-icons a{display:inline-block;}
 .site-footer .social-icons svg{display:block;}
 
